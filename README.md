@@ -35,11 +35,11 @@ _Auto-updated by [`scripts/update_readme.cpp`](scripts/update_readme.cpp) on eve
 | Problem Letter | Solved |
 |-----------------|--------|
 | A | 190 |
-| B | 64 |
+| B | 65 |
 | C | 16 |
 | D | 7 |
 | E | 1 |
-| **Total** | **278** |
+| **Total** | **279** |
 <!-- PROGRESS-TRACKER:END -->
 
 
