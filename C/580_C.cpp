@@ -1,6 +1,6 @@
 /*
-
-
+C. Kefa and Park
+https://codeforces.com/problemset/problem/580/C
 */
 
 #include <bits/stdc++.h>
