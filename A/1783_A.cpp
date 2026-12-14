@@ -1,3 +1,4 @@
+
 /*
 A. Make it Beautiful
 https://codeforces.com/problemset/problem/1783/A
@@ -31,13 +32,13 @@ void solve()
             continue;
         }
 
-        swap(a[0], a[n - 1]);
-
         cout << "YES\n";
 
-        for (int x : a)
+        cout << a[n - 1] << " ";
+
+        for (int i = 0; i < n - 1; i++)
         {
-            cout << x << " ";
+            cout << a[i] << " ";
         }
 
         cout << "\n";
