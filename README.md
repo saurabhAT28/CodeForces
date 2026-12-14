@@ -34,12 +34,12 @@ _Auto-updated by [`scripts/update_readme.cpp`](scripts/update_readme.cpp) on eve
 <!-- PROGRESS-TRACKER:START -->
 | Problem Letter | Solved |
 |-----------------|--------|
-| A | 190 |
+| A | 191 |
 | B | 69 |
 | C | 18 |
 | D | 7 |
 | E | 1 |
-| **Total** | **285** |
+| **Total** | **286** |
 <!-- PROGRESS-TRACKER:END -->
 
 
