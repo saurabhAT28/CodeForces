@@ -7,8 +7,6 @@ https://codeforces.com/problemset/problem/1783/A
 #include <bits/stdc++.h>
 using namespace std;
 
-typedef long long ll;
-
 void solve()
 {
     int t;
@@ -26,17 +24,20 @@ void solve()
             cin >> a[i];
         }
 
+        sort(a.begin(), a.end());
+
         if (a[0] == a[n - 1])
         {
             cout << "NO\n";
-            continue;
+            return;
         }
+
+        // Maximum first, minimum second
+        swap(a[0], a[n - 1]);
 
         cout << "YES\n";
 
-        cout << a[n - 1] << " ";
-
-        for (int i = 0; i < n - 1; i++)
+        for (int i = 0; i < n; i++)
         {
             cout << a[i] << " ";
         }
