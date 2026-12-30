@@ -24,15 +24,12 @@ void solve()
             cin >> a[i];
         }
 
-        sort(a.begin(), a.end());
-
         if (a[0] == a[n - 1])
         {
             cout << "NO\n";
             return;
         }
 
-        // Maximum first, minimum second
         swap(a[0], a[n - 1]);
 
         cout << "YES\n";
